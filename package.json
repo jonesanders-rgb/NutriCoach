@@ -1,0 +1,8 @@
+{
+  "name": "nutricoach",
+  "private": true,
+  "scripts": {
+    "dev:server": "pnpm --filter nutricoach-server dev",
+    "build:server": "pnpm --filter nutricoach-server build"
+  }
+}
